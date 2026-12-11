@@ -6,7 +6,7 @@
 
 A dynamically generated activity graph to show your GitHub activities of last 31 days.
 
-### ⚠️ NOTICE: DEPLOYMENT MOVED ⚠️
+### ⚠️ NOTICE: DEPLOYMENT MOVED ⚠️ 
 
 The Vercel URL `https://github-readme-activity-graph.vercel.app` is **deprecated** and no longer serves graphs. The graph is now hosted on Cloudflare Workers:
 
@@ -521,7 +521,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 </br>
 <hr/>
 
-## Star History
+## Star History  
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Ashutosh00710/github-readme-activity-graph&type=Timeline)](https://star-history.com/#Ashutosh00710/github-readme-activity-graph&Timeline)
 
